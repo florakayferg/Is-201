@@ -1,0 +1,25 @@
+body {
+    background-color: #fdfaf6; /* Requirement: Custom background */
+    font-family: 'Georgia', serif; /* Requirement: Custom font */
+    color: #333; /* Requirement: Font color */
+}
+
+/* Requirement: Use divs for positioning */
+.content-box {
+    width: 80%;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+h1 {
+    color: #5d4037;
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewing App</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">Sewing Studio</a> |
+        <a href="post.html">Career Path</a> |
+        <a href="contact.html">Sewing App</a>
+    </nav>
+    <div class="page-shell" style="text-align:center;">
+        <h2>Fabric Cost Calculator</h2>
+        <input type="number" id="yards" placeholder="Yards">
+        <input type="number" id="price" placeholder="Price per yard">
+        <button onclick="calc()">Calculate</button>
+        <h3 id="result">Total: $0.00</h3>
+        <a class="back-link" href="about.html">Back to Sewing Studio</a>
+    </div>
+
+    <script>
+        function calc() {
+            let y = document.getElementById('yards').value;
+            let p = document.getElementById('price').value;
+            let total = (y * p) + 5.00; // Adding a $5 notion fee
+            document.getElementById('result').innerHTML = "Total: $" + total.toFixed(2);
+        }
+    </script>
+</body>
+</html>

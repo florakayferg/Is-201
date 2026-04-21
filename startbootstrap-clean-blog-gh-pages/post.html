@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewing Project Cost Calculator</title>
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">Sewing Studio</a> |
+        <a href="post.html">Career Path</a> |
+        <a href="contact.html">Sewing App</a>
+    </nav>
+    <div class="page-shell" style="text-align:center;">
+        <h2>Sewing Project Calculator</h2>
+        <p>Calculate the estimated cost of your next garment.</p>
+        <input type="number" id="yards" placeholder="Yards of fabric needed">
+        <input type="number" id="price" placeholder="Price per yard">
+        <br>
+        <button onclick="calculateTotal()">Calculate Total</button>
+        <h3 id="result">Total: $0.00</h3>
+        <a class="back-link" href="index.html">Back Home</a>
+    </div>
+
+    <script>
+        function calculateTotal() {
+            const yards = document.getElementById('yards').value;
+            const price = document.getElementById('price').value;
+            const total = yards * price;
+            // Add a small creative detail: 10% for notions (thread, buttons)
+            const grandTotal = total * 1.10;
+            document.getElementById('result').innerHTML = "Total (incl. notions): $" + grandTotal.toFixed(2);
+        }
+    </script>
+</body>
+</html>
